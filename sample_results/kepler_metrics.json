@@ -1,0 +1,41 @@
+{
+  "provenance": {
+    "source_url": "https://archive.stsci.edu/pub/kepler/lightcurves/0108/010874614/kplr010874614-2009166043257_llc.fits",
+    "catalog_url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-6%20b",
+    "sha256": "9fa1cfd9ec06c1640dd622cbcc68808219d6d7af8630798d2402e97509d1d615",
+    "fits_checksum_status": {
+      "PRIMARY": 1,
+      "LIGHTCURVE": 0,
+      "APERTURE": 0
+    },
+    "mirror_url": "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0108/010874614/kplr010874614-2009166043257_llc.fits",
+    "matches_archive_and_mirror_sha256": true,
+    "kepler_id": 10874614,
+    "quarter": 1,
+    "data_release": 25,
+    "flux_column": "PDCSAP_FLUX",
+    "time_reference": "BKJD (BJD - 2454833)",
+    "raw_rows": 1639,
+    "valid_rows": 1405,
+    "rejected_rows": 234,
+    "first_bkjd": 131.51178135778173,
+    "last_bkjd": 164.98320866083668
+  },
+  "fit_rows": 1117,
+  "holdout_rows": 288,
+  "fit_span_days": 25.093374468800903,
+  "holdout_span_days": 8.357618531110347,
+  "split_bkjd": 156.61535183507294,
+  "period_days": 3.2299999999999813,
+  "catalog_period_days": 3.234699282,
+  "absolute_period_error_days": 0.0046992820000184565,
+  "relative_period_error_pct": 0.14527724497199357,
+  "estimated_phase": 0.90625,
+  "duration_days": 0.14,
+  "training_score": 32.29758945691251,
+  "fit_depth_ppm": 8932.000016292795,
+  "holdout_depth_ppm": 8201.340647129407,
+  "holdout_in_transit_rows": 14,
+  "holdout_out_of_transit_rows": 274,
+  "holdout_predicted_transits": 2
+}
